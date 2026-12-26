@@ -21,12 +21,13 @@ I build systems end to end — clean data models, honest interfaces, and softwar
 
 ## Selected Work
 
-Six systems in production, in the field, or on a hackathon stage.
+Seven systems in production, in the field, open source, or on a hackathon stage.
 
 | Project | Details |
 | :--- | :--- |
 | **ADAS Globus CRM**<br><sub>2026 · Private</sub> | Production CRM and outreach platform for a US/Canada accounting-staffing firm: contacts, deals, multi-step sequences, campaigns, a unified Microsoft 365 inbox, Apollo.io and n8n integrations, and CAN-SPAM/CASL checks. In daily use since November 2026.<br><br>`TypeScript` `PostgreSQL` `Microsoft 365` `n8n` |
 | **VeinzPay**<br><sub>2026 · Private</sub> | End-to-end palm-vein payment platform: an RK3568 POS terminal running local 1:N matching, a double-entry wallet and Razorpay settlement server, Android and iOS wallets, and a dual admin/merchant console. The terminal matches; the server decides every limit, balance, and PIN step.<br><br>`C++` `Node.js` `Razorpay` `Android` |
+| **OrbitDesk**<br><sub>2026 · [Repo](https://github.com/Destroyerved/orbitdesk) · [Live demo](https://destroyerved.github.io/orbitdesk/app/) · [Download](https://github.com/Destroyerved/orbitdesk/releases/latest)</sub> | Open-source remote access to your own computers: screen, shell, files and ports, from a browser, an Android app or a terminal. Sessions are end-to-end encrypted (ECDH P-256, AES-256-GCM), so the self-hosted server only passes them on and can't read them. The picture goes straight between devices over WebRTC when it can. For Windows and Linux PCs, with 87 automated tests.<br><br>`Electron` `WebRTC` `Node.js` `Android` |
 | **Veinz.Co**<br><sub>2026 · [Live](https://veinz-eta.vercel.app)</sub> | Investor and product showcase for VEINZ's palm-vein payment and identity platform — a scroll-driven 3D hand that tells the story through the terminal, wall unit, and metro gate.<br><br>`Three.js` `GSAP` `Vite` `Creative dev` |
 | **Domin8r**<br><sub>2026 · Private</sub> | Staffing automation for NHS Allocate BankStaff: watches shift boards, matches nurses by skill, band, place, and availability, and alerts the team before a shift disappears. Includes a Swansea Bay edition and a Rust front door over shared WAL SQLite.<br><br>`TypeScript` `Rust` `SQLite` `Automation` |
 | **Alexia**<br><sub>2026 · [Repo](https://github.com/Destroyerved/Alexia)</sub> | Autonomous DevSecOps guardian built for the Nebius × NVIDIA hackathon. Five agents — Builder, Deployer, Healer, Sentinel, and Integrity — review, deploy, heal, secure, and snapshot a server, proving every fix in a RED→GREEN sandbox before opening a PR.<br><br>`Python` `NVIDIA Nemotron` `AI agents` `DevSecOps` |
@@ -56,7 +57,6 @@ Client, startup, and hardware-bound builds. Summaries cover architecture and cap
 
 | System | Details |
 | :--- | :--- |
-| **OrbitDesk**<br><sub>Private</sub> | Self-hosted zero-trust remote desktop and remote shell: ephemeral ECDH P-256 + AES-256-GCM through a blind relay, 60 FPS WebRTC P2P desktop with relay fallback, xterm.js PTY shell, chunked file transfer, TCP port tunneling, TOTP 2FA, and Cloudflare Tunnel / Tailscale exposure.<br><br>`Electron` `WebRTC` `WebSockets` `SQLite` |
 | **PDEU IIC Palm Attendance**<br><sub>Private</sub> | Zero-cloud palm-vein attendance engineered for 5-inch dual-camera (RGB + IR) handheld POS terminals with 2 GB RAM — on-device MVVM + Room persistence and an embedded HTTP server serving a real-time LAN dashboard.<br><br>`Kotlin` `Jetpack Compose` `Room` `Embedded REST` |
 | **CSGC Gaming Arena**<br><sub>Private · [Live](https://csgc-arena.vercel.app)</sub> | Official esports platform for the Computer Science & Gaming Club across BGMI, CODM, Free Fire, and Valorant — squad registration with auto-generated UPI QR payment verification, a 24-team rotating-lobby bracket engine, live scoreboards, and an admin control room.<br><br>`Next.js 14` `Tailwind` `Firebase` |
 | **TorSpectre**<br><sub>Private</sub> | Dark-web intelligence and operator-attribution architecture *(SIH PS-SW-004)* — monitors Tor hidden-service marketplaces and correlates network and OSINT indicators for law-enforcement analysis.<br><br>`Tor / OSINT` `Threat Intel` |
